@@ -7,8 +7,8 @@ A lesson-wise collection of Python Matplotlib examples, graph explanations, and 
 | Day | Topics | Status |
 |---|---|---|
 | Day 01 | Introduction, figures, axes, line plots | Materials added |
-| Day 02 | Vertical, horizontal, and grouped bar charts | Not started |
-| Day 03 | Scatter plots and bubble charts | Not started |
+| Day 02 | Vertical, horizontal, and grouped bar charts | Materials added |
+| Day 03 | Scatter plots and bubble charts | Materials added |
 | Day 04 | Histograms and bins | Not started |
 | Day 05 | Pie and donut charts | Not started |
 | Day 06 | Box plots and outliers | Not started |
@@ -19,10 +19,16 @@ A lesson-wise collection of Python Matplotlib examples, graph explanations, and 
 | Day 11 | Visualizing real-world datasets | Not started |
 | Day 12 | ML-focused visualizations and mini project | Not started |
 
+## Lesson files
+
+- [Day 1 — Introduction and line plot](Day-01/README.md)
+- [Day 2 — Bar charts](Day-02/README.md)
+- [Day 3 — Scatter plots and bubble charts](Day-03/README.md)
+
 ## How to use this repository
 
-1. Install Matplotlib: `pip install matplotlib`
-2. Run a lesson file with Python, for example: `python Day-01/01_intro_and_line_plot.py`
+1. Install Matplotlib: pip install matplotlib
+2. Run a lesson file with Python, for example: python Day-02/01_bar_charts.py
 3. Read the matching lesson notes and answer the practice questions.
 4. Change the data and observe how the graph changes.
 
