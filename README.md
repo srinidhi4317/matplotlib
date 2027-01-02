@@ -9,8 +9,8 @@ A lesson-wise collection of Python Matplotlib examples, graph explanations, and 
 | Day 01 | Introduction, figures, axes, line plots | Materials added |
 | Day 02 | Vertical, horizontal, and grouped bar charts | Materials added |
 | Day 03 | Scatter plots and bubble charts | Materials added |
-| Day 04 | Histograms and bins | Not started |
-| Day 05 | Pie and donut charts | Not started |
+| Day 04 | Histograms and bins | Materials added |
+| Day 05 | Pie and donut charts | Materials added |
 | Day 06 | Box plots and outliers | Not started |
 | Day 07 | Subplots and multiple graphs | Not started |
 | Day 08 | Heatmaps and color maps | Not started |
@@ -20,6 +20,9 @@ A lesson-wise collection of Python Matplotlib examples, graph explanations, and 
 | Day 12 | ML-focused visualizations and mini project | Not started |
 
 ## Lesson files
+
+- [Day 4 — Histograms and bins](Day-04/README.md)
+- [Day 5 — Pie and donut charts](Day-05/README.md)
 
 - [Day 1 — Introduction and line plot](Day-01/README.md)
 - [Day 2 — Bar charts](Day-02/README.md)
